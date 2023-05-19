@@ -14,6 +14,7 @@
     - `PIL`: Python Imaging Library (PIL)는 이미지 처리와 관련된 작업을 위한 라이브러리입니다.
     - `pdfplumber`: 이 라이브러리는 PDF 파일에서 텍스트를 추출하는 데 사용됩니다.
     - `langchain`: 이 패키지는 자연어 처리 작업을 위해 사용되며, 특히 텍스트의 요약, 질문 생성, 대화 생성 등의 작업을 수행합니다.
+https://python.langchain.com/en/latest/index.html
 
 2. **코드 분석**:
     - `process_and_convert(files)`: 이 함수는 업로드된 파일을 처리하고 텍스트로 변환하는 역할을 합니다. 지원하는 파일 형식은 이미지와 PDF입니다. 이미지는 Google Cloud Vision API를 통해 텍스트로 변환되며, PDF는 `pdfplumber`를 사용하여 텍스트로 변환됩니다.
